@@ -1,0 +1,1781 @@
+2026-07-03 16:21:33,873 [INFO] Application — 🚀 تشغيل النظام
+2026-07-03 16:22:39,708 [INFO] Application — 🚀 تشغيل النظام
+2026-07-03 16:24:28,845 [INFO] Application — تم اختيار المهمة: 2
+2026-07-03 16:25:02,951 [INFO] DataLoader.main_portfolio — ✅ تم تحميل الملف بنجاح — C:/Users/dell/Downloads/فايلات مهاره/المحفظه الموزعه.xlsx (54023 صف)
+2026-07-03 16:25:25,382 [INFO] DataLoader.main_portfolio — ✅ تم تحميل الملف بنجاح — C:/Users/dell/Downloads/فايلات مهاره/المحفظه الموزعه.xlsx (54023 صف)
+2026-07-03 16:25:43,405 [INFO] DataLoader.main_portfolio — ✅ تم تحميل الملف بنجاح — C:/Users/dell/Downloads/فايلات مهاره/المحفظه الموزعه.xlsx (54023 صف)
+2026-07-03 16:25:43,422 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_contact_status_20260703_162543.xlsx
+2026-07-03 16:25:43,441 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (54023 صف)
+2026-07-03 16:25:43,890 [INFO] Module2_Contact — ✅ التوصل: 34010 تم | 10258 عدم | 9755 غير محدد
+2026-07-03 16:25:43,891 [ERROR] Application — خطأ أثناء التحليل
+Traceback (most recent call last):
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\gui\app.py", line 254, in _run_analysis
+    writer.write_contact(
+    ~~~~~~~~~~~~~~~~~~~~^
+        r["data"],
+        ^^^^^^^^^^
+    ...<2 lines>...
+        r["pivot_status"],
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\export\excel_writer.py", line 187, in write_contact
+    write_dataframe(ws, contact_data, header_color=GREEN)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\export\formatters.py", line 140, in write_dataframe
+    cell.alignment = _arabic_align()
+                     ~~~~~~~~~~~~~^^
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\export\formatters.py", line 73, in _arabic_align
+    return Alignment(horizontal="right", vertical="center",
+                     text_rotation=0, wrap_text=wrap, reading_order=2)
+TypeError: Alignment.__init__() got an unexpected keyword argument 'reading_order'. Did you mean 'readingOrder'?
+2026-07-03 16:48:39,236 [INFO] Application — 🚀 تشغيل النظام
+2026-07-03 16:48:46,469 [INFO] Application — تم اختيار المهمة: 2
+2026-07-03 16:49:26,031 [INFO] DataLoader.main_portfolio — ✅ تم تحميل الملف بنجاح — C:/Users/dell/Downloads/فايلات مهاره/المحفظه الموزعه.xlsx (54023 صف)
+2026-07-03 16:49:56,565 [INFO] DataLoader.main_portfolio — ✅ تم تحميل الملف بنجاح — C:/Users/dell/Downloads/فايلات مهاره/المحفظه الموزعه.xlsx (54023 صف)
+2026-07-03 16:50:26,263 [INFO] DataLoader.main_portfolio — ✅ تم تحميل الملف بنجاح — C:/Users/dell/Downloads/فايلات مهاره/المحفظه الموزعه.xlsx (54023 صف)
+2026-07-03 16:50:26,268 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_contact_status_20260703_165026.xlsx
+2026-07-03 16:50:26,274 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (54023 صف)
+2026-07-03 16:50:27,141 [INFO] Module2_Contact — ✅ التوصل: 34010 تم | 10258 عدم | 9755 غير محدد
+2026-07-03 16:58:57,641 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-03 16:58:57,652 [INFO] ExcelWriter — ✅ Dashboard sheet written
+2026-07-03 16:58:57,657 [INFO] ExcelWriter — ✅ Summary sheet written (6 KPIs)
+2026-07-03 16:59:23,985 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_contact_status_20260703_165026.xlsx
+2026-07-03 17:14:52,529 [INFO] numexpr.utils — NumExpr defaulting to 16 threads.
+2026-07-03 17:14:53,248 [INFO] Application — 🚀 تشغيل النظام
+2026-07-03 17:15:28,915 [INFO] numexpr.utils — NumExpr defaulting to 16 threads.
+2026-07-03 17:15:29,600 [INFO] Application — 🚀 تشغيل النظام
+2026-07-03 17:15:37,769 [INFO] Application — تم اختيار المهمة: 2
+2026-07-03 17:15:48,442 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-03 17:15:48,442 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-03 17:15:48,442 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-03 17:15:48,695 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.29 ثانية
+2026-07-03 17:15:48,696 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-03 17:15:51,619 [ERROR] Application — خطأ أثناء التحليل
+Traceback (most recent call last):
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\gui\app.py", line 227, in _run_analysis
+    status("جاري قراءة ملفات الإكسل...")
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\gui\app.py", line 218, in status
+    self.root.after(0, proc.set_status, msg)
+                       ^^^^^^^^^^^^^^^
+AttributeError: 'ProcessingPanel' object has no attribute 'set_status'. Did you mean: 'set_stage'?
+2026-07-03 17:19:02,955 [INFO] numexpr.utils — NumExpr defaulting to 16 threads.
+2026-07-03 17:19:03,658 [INFO] Application — 🚀 تشغيل النظام
+2026-07-03 17:19:08,901 [INFO] Application — تم اختيار المهمة: 2
+2026-07-03 17:19:18,744 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-03 17:19:18,745 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-03 17:19:18,745 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-03 17:19:18,974 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.29 ثانية
+2026-07-03 17:19:18,974 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-03 17:19:23,249 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-03 17:19:23,367 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_contact_status_20260703_171923.xlsx
+2026-07-03 17:19:23,376 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (54023 صف)
+2026-07-03 17:19:23,376 [ERROR] Application — خطأ أثناء التحليل
+Traceback (most recent call last):
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\gui\app.py", line 281, in _run_analysis
+    r = ContactStatusModule().run(portfolio)
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\modules\module2_contact.py", line 31, in run
+    df = portfolio.copy()
+         ^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'copy'
+2026-07-03 17:21:45,901 [INFO] numexpr.utils — NumExpr defaulting to 16 threads.
+2026-07-03 17:21:46,623 [INFO] Application — 🚀 تشغيل النظام
+2026-07-03 17:21:52,502 [INFO] Application — تم اختيار المهمة: 2
+2026-07-03 17:22:09,299 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-03 17:22:09,299 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-03 17:22:09,300 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-03 17:22:09,496 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.23 ثانية
+2026-07-03 17:22:09,496 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-03 17:22:11,839 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-03 17:22:11,948 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_contact_status_20260703_172211.xlsx
+2026-07-03 17:22:11,957 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (54023 صف)
+2026-07-03 17:28:27,639 [ERROR] Application — خطأ أثناء التحليل
+Traceback (most recent call last):
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\gui\app.py", line 283, in _run_analysis
+    writer.write_contact(
+    ~~~~~~~~~~~~~~~~~~~~^
+        r["data"],
+        ^^^^^^^^^^
+    ...<2 lines>...
+        r["pivot_status"],
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\export\excel_writer.py", line 187, in write_contact
+    write_dataframe(ws, contact_data, header_color=GREEN)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\export\formatters.py", line 165, in write_dataframe
+    _auto_fit_columns(ws, df, start_row, start_col)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\export\formatters.py", line 181, in _auto_fit_columns
+    max_data_len = sample.cast(pl.String).str.len_chars().max() if len(sample) else 0
+                               ^^
+NameError: name 'pl' is not defined. Did you mean: 'pd'?
+2026-07-03 17:36:29,253 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-03 17:36:29,255 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-03 17:36:29,267 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-03 17:36:29,274 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-03 17:36:29,282 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-03 17:36:29,284 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-03 17:36:29,292 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-03 17:36:29,554 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-03 17:36:29,554 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-03 17:37:12,687 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-03 17:37:12,688 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-03 17:37:12,700 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-03 17:37:12,707 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-03 17:37:12,711 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-03 17:37:12,712 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-03 17:37:12,719 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-03 17:37:12,986 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-03 17:37:12,986 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-03 17:37:54,795 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-03 17:37:54,796 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-03 17:37:54,808 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-03 17:37:54,815 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-03 17:37:54,819 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-03 17:37:54,819 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-03 17:37:54,826 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-03 17:37:55,090 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_t.xlsx
+2026-07-03 17:37:55,090 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-03 17:39:32,534 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-03 17:39:32,570 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-03 17:39:32,576 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-03 17:39:32,587 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-03 17:39:32,590 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-03 17:39:32,595 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-03 17:39:32,602 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-03 17:39:32,608 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-03 17:39:32,892 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_final.xlsx
+2026-07-03 17:39:32,892 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-03 17:51:12,042 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-03 17:51:12,087 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-03 17:51:12,094 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-03 17:51:12,099 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-03 17:51:12,103 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-03 17:51:12,108 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-03 17:51:12,119 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-03 17:51:12,128 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-03 17:51:12,387 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_final.xlsx
+2026-07-03 17:51:12,387 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-03 17:52:35,472 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-03 17:52:35,511 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-03 17:52:35,520 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-03 17:52:35,530 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-03 17:52:35,534 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-03 17:52:35,539 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-03 17:52:35,549 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-03 17:52:35,560 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-03 17:52:35,825 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_ok.xlsx
+2026-07-03 17:52:35,825 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-03 17:52:35,887 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-03 17:52:35,887 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-03 17:52:35,932 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-03 17:52:35,932 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-03 17:52:35,980 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-03 17:52:35,981 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-03 17:52:35,988 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-03 17:52:36,026 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-03 17:52:36,041 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-03 17:52:36,045 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-03 17:52:36,045 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-03 17:52:36,089 [INFO] ExcelWriter — ✅ الجدولة sheet written (10 rows)
+2026-07-03 17:52:36,089 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-03 17:52:36,133 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-03 17:52:36,134 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-03 17:52:36,184 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-03 17:52:36,189 [INFO] ExcelWriter — ✅ Dashboard sheet written
+2026-07-03 17:52:36,204 [INFO] ExcelWriter — ✅ Summary sheet written (39 KPIs)
+2026-07-03 17:52:36,364 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_ok.xlsx
+2026-07-03 17:53:09,675 [INFO] Application — 🚀 تشغيل النظام
+2026-07-03 17:56:27,586 [INFO] Application — 🚀 تشغيل النظام
+2026-07-03 17:56:29,961 [INFO] Application — تم اختيار المهمة: 2
+2026-07-03 17:56:39,156 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-03 17:56:39,156 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-03 17:56:39,156 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-03 17:56:39,383 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.29 ثانية
+2026-07-03 17:56:39,384 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-03 17:56:41,576 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-03 17:56:41,689 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_contact_status_20260703_175641.xlsx
+2026-07-03 17:56:41,704 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (54023 صف)
+2026-07-03 18:03:16,435 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-03 18:03:16,458 [INFO] ExcelWriter — ✅ Dashboard sheet written
+2026-07-03 18:03:16,461 [INFO] ExcelWriter — ✅ Summary sheet written (5 KPIs)
+2026-07-03 18:03:36,749 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_contact_status_20260703_175641.xlsx
+2026-07-03 18:07:43,398 [INFO] Application — تم اختيار المهمة: 1
+2026-07-03 18:07:52,525 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-03 18:07:52,527 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-03 18:08:05,437 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: وعود السداد.xlsx (2031 صف) في 0.04 ثانية
+2026-07-03 18:08:05,437 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-03 18:08:07,718 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-03 18:08:07,718 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-03 18:08:07,790 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_system_errors_20260703_180807.xlsx
+2026-07-03 18:08:07,810 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (54023 صف)
+2026-07-03 18:14:27,798 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (54023 rows)
+2026-07-03 18:14:27,810 [INFO] ExcelWriter — ✅ Dashboard sheet written
+2026-07-03 18:14:27,814 [INFO] ExcelWriter — ✅ Summary sheet written (8 KPIs)
+2026-07-03 18:14:47,933 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_system_errors_20260703_180807.xlsx
+2026-07-03 18:29:41,435 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-03 18:29:41,573 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-03 18:29:41,585 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-03 18:29:41,601 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-03 18:29:41,607 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-03 18:29:41,615 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-03 18:29:41,633 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-03 18:29:41,651 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-03 18:29:42,070 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_validate.xlsx
+2026-07-03 18:29:42,070 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-03 18:29:42,207 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-03 18:29:42,208 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-03 18:29:42,272 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-03 18:29:42,272 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-03 18:29:42,344 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-03 18:29:42,344 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-03 18:29:42,350 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-03 18:29:42,401 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-03 18:29:42,423 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-03 18:29:42,431 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-03 18:29:42,431 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-03 18:29:42,508 [INFO] ExcelWriter — ✅ الجدولة sheet written (10 rows)
+2026-07-03 18:29:42,508 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-03 18:29:42,593 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-03 18:29:42,594 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-03 18:29:42,677 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-03 18:29:42,686 [INFO] ExcelWriter — ✅ Dashboard sheet written
+2026-07-03 18:29:42,706 [INFO] ExcelWriter — ✅ Summary sheet written (39 KPIs)
+2026-07-03 18:29:43,082 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_validate.xlsx
+2026-07-04 02:33:54,578 [INFO] Application — 🚀 تشغيل النظام
+2026-07-04 02:34:01,868 [INFO] Application — تم اختيار المهمة: 1
+2026-07-04 02:34:15,114 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-04 02:34:15,114 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-04 02:34:15,114 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-04 02:34:15,596 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 2.06 ثانية
+2026-07-04 02:34:15,597 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 02:34:22,659 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: وعود السداد.xlsx (2031 صف) في 0.06 ثانية
+2026-07-04 02:34:22,660 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-04 02:34:27,248 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 02:34:27,248 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-04 02:34:27,464 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_system_errors_20260704_023427.xlsx
+2026-07-04 02:34:27,492 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (54023 صف)
+2026-07-04 02:56:40,505 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (54023 rows)
+2026-07-04 02:56:40,547 [INFO] ExcelWriter — ✅ Dashboard sheet written
+2026-07-04 02:56:40,577 [INFO] ExcelWriter — ✅ Summary sheet written (8 KPIs)
+2026-07-04 02:57:16,089 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_system_errors_20260704_023427.xlsx
+2026-07-04 03:04:09,488 [INFO] Application — تم اختيار المهمة: 7
+2026-07-04 03:04:24,912 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 03:04:24,913 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 03:04:34,306 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-04 03:04:34,307 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-04 03:04:40,270 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 27, falling back to string
+2026-07-04 03:04:40,271 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 28, falling back to string
+2026-07-04 03:04:40,271 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 29, falling back to string
+2026-07-04 03:04:40,304 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: سداد مهاره.xlsx (1120 صف) في 0.08 ثانية
+2026-07-04 03:04:40,305 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد مهاره.xlsx
+2026-07-04 03:04:41,581 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 03:04:41,581 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-04 03:04:41,582 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد مهاره.xlsx
+2026-07-04 03:04:41,713 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_targets_20260704_030441.xlsx
+2026-07-04 03:04:41,738 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (54023 صف)
+2026-07-04 03:24:09,463 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (54023 rows)
+2026-07-04 03:24:09,501 [INFO] ExcelWriter — ✅ Dashboard sheet written
+2026-07-04 03:24:09,505 [INFO] ExcelWriter — ✅ Summary sheet written (5 KPIs)
+2026-07-04 03:24:47,469 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_targets_20260704_030441.xlsx
+2026-07-04 03:46:24,700 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 03:46:24,780 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 03:46:24,787 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 03:46:24,797 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 03:46:24,802 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 03:46:24,807 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 03:46:24,814 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 03:46:24,824 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 03:46:25,102 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_validate.xlsx
+2026-07-04 03:46:25,102 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 03:46:25,189 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-04 03:46:25,189 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 03:46:25,233 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 03:46:25,233 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 03:46:25,278 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 03:46:25,279 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 03:46:25,282 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 03:46:25,317 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-04 03:46:25,330 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-04 03:46:25,334 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-04 03:46:25,334 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 03:46:25,375 [INFO] ExcelWriter — ✅ الجدولة sheet written (10 rows)
+2026-07-04 03:46:25,375 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 03:46:25,419 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-04 03:46:25,419 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 03:46:25,464 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-04 03:46:25,473 [INFO] ExcelWriter — ✅ Dashboard sheet written
+2026-07-04 03:46:25,486 [INFO] ExcelWriter — ✅ Summary sheet written (38 KPIs)
+2026-07-04 03:46:25,620 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_validate.xlsx
+2026-07-04 03:47:19,364 [INFO] Application — 🚀 تشغيل النظام
+2026-07-04 03:47:27,385 [INFO] Application — تم اختيار المهمة: 4
+2026-07-04 03:47:38,381 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-04 03:47:38,381 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-04 03:47:38,381 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-04 03:47:38,601 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.21 ثانية
+2026-07-04 03:47:38,602 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 03:48:44,915 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 27, falling back to string
+2026-07-04 03:48:44,915 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 28, falling back to string
+2026-07-04 03:48:44,915 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 29, falling back to string
+2026-07-04 03:48:44,921 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: سداد مهاره.xlsx (1120 صف) في 0.02 ثانية
+2026-07-04 03:48:44,921 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد مهاره.xlsx
+2026-07-04 03:49:00,183 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: سداد الشركه.xlsx (1079 صف) في 0.02 ثانية
+2026-07-04 03:49:00,183 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد الشركه.xlsx
+2026-07-04 03:49:01,762 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 03:49:01,763 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد مهاره.xlsx
+2026-07-04 03:49:01,763 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد الشركه.xlsx
+2026-07-04 03:49:01,869 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_payments_20260704_034901.xlsx
+2026-07-04 03:49:01,894 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 03:49:01,942 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 03:55:45,225 [INFO] ExcelWriter — ✅ الإضافة sheet written (53808 rows)
+2026-07-04 03:55:47,416 [INFO] ExcelWriter — ✅ التسوية sheet written (1079 rows)
+2026-07-04 03:55:47,425 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-04 03:55:47,447 [INFO] ExcelWriter — ✅ Dashboard sheet written
+2026-07-04 03:55:47,452 [INFO] ExcelWriter — ✅ Summary sheet written (10 KPIs)
+2026-07-04 03:56:08,905 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_payments_20260704_034901.xlsx
+2026-07-04 03:58:46,394 [INFO] Application — تم اختيار المهمة: 5
+2026-07-04 03:58:53,712 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 03:58:53,713 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 03:58:59,886 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: وعود السداد.xlsx (2031 صف) في 0.03 ثانية
+2026-07-04 03:58:59,886 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-04 03:59:00,659 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 03:59:00,659 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-04 03:59:00,712 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_scheduling_20260704_035900.xlsx
+2026-07-04 03:59:00,742 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (54023 صف)
+2026-07-04 04:05:34,233 [INFO] ExcelWriter — ✅ الجدولة sheet written (54023 rows)
+2026-07-04 04:05:34,249 [INFO] ExcelWriter — ✅ Dashboard sheet written
+2026-07-04 04:05:34,252 [INFO] ExcelWriter — ✅ Summary sheet written (6 KPIs)
+2026-07-04 04:05:54,485 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_scheduling_20260704_035900.xlsx
+2026-07-04 04:07:14,480 [INFO] Application — تم اختيار المهمة: 6
+2026-07-04 04:07:20,665 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 04:07:20,665 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 04:07:28,915 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-04 04:07:28,916 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-04 04:07:30,381 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 04:07:30,381 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-04 04:07:30,409 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_withdrawal_20260704_040730.xlsx
+2026-07-04 04:07:30,420 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (54023 صف)
+2026-07-04 04:14:08,809 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (54023 rows)
+2026-07-04 04:14:08,830 [INFO] ExcelWriter — ✅ Dashboard sheet written
+2026-07-04 04:14:08,832 [INFO] ExcelWriter — ✅ Summary sheet written (4 KPIs)
+2026-07-04 04:14:29,557 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_withdrawal_20260704_040730.xlsx
+2026-07-04 15:21:38,483 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 15:21:38,652 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 15:21:38,685 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 15:21:38,720 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 15:21:38,752 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 15:21:38,787 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 15:21:38,828 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 15:21:39,810 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_validate.xlsx
+2026-07-04 15:21:39,810 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 15:21:39,971 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-04 15:21:39,971 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 15:21:40,083 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 15:21:40,084 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 15:21:40,159 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 15:21:40,159 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 15:21:40,210 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-04 15:21:40,237 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-04 15:21:40,238 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-04 15:21:40,238 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 15:21:40,318 [INFO] ExcelWriter — ✅ الجدولة sheet written (10 rows)
+2026-07-04 15:21:40,318 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 15:21:40,432 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-04 15:21:40,432 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 15:21:40,602 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-04 15:21:40,618 [INFO] ExcelWriter — ✅ Dashboard sheet written
+2026-07-04 15:21:40,640 [INFO] ExcelWriter — ✅ Summary sheet written (38 KPIs)
+2026-07-04 15:21:41,045 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_validate.xlsx
+2026-07-04 15:47:41,515 [INFO] Application — 🚀 تشغيل النظام
+2026-07-04 15:47:49,014 [INFO] Application — تم اختيار المهمة: 4
+2026-07-04 15:48:00,378 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-04 15:48:00,378 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-04 15:48:00,378 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-04 15:48:00,641 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.35 ثانية
+2026-07-04 15:48:00,642 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 15:48:07,322 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 27, falling back to string
+2026-07-04 15:48:07,322 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 28, falling back to string
+2026-07-04 15:48:07,322 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 29, falling back to string
+2026-07-04 15:48:07,328 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: سداد مهاره.xlsx (1120 صف) في 0.02 ثانية
+2026-07-04 15:48:07,330 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد مهاره.xlsx
+2026-07-04 15:48:21,260 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد مهاره.xlsx
+2026-07-04 15:48:21,260 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد مهاره.xlsx
+2026-07-04 15:48:28,614 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: سداد الشركه.xlsx (1079 صف) في 0.01 ثانية
+2026-07-04 15:48:28,614 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد الشركه.xlsx
+2026-07-04 15:48:34,170 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 15:48:34,171 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد مهاره.xlsx
+2026-07-04 15:48:34,171 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد الشركه.xlsx
+2026-07-04 15:48:34,291 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_payments_20260704_154834.xlsx
+2026-07-04 15:48:34,315 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 15:48:37,633 [INFO] ExcelWriter — ✅ الإضافة sheet written (1079 rows)
+2026-07-04 15:48:40,218 [INFO] ExcelWriter — ✅ التسوية sheet written (1079 rows)
+2026-07-04 15:56:00,220 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (54023 rows)
+2026-07-04 15:56:00,244 [INFO] ExcelWriter — ✅ Dashboard sheet written
+2026-07-04 15:56:00,252 [INFO] ExcelWriter — ✅ Summary sheet written (10 KPIs)
+2026-07-04 15:56:24,605 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_payments_20260704_154834.xlsx
+2026-07-04 16:08:39,493 [INFO] Application — تم اختيار المهمة: 8
+2026-07-04 16:08:46,056 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 16:08:46,058 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 16:08:51,801 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: وعود السداد.xlsx (2031 صف) في 0.04 ثانية
+2026-07-04 16:08:51,801 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-04 16:08:56,947 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد مهاره.xlsx
+2026-07-04 16:08:56,949 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد مهاره.xlsx
+2026-07-04 16:09:01,415 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد الشركه.xlsx
+2026-07-04 16:09:01,416 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد الشركه.xlsx
+2026-07-04 16:09:03,192 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 16:09:03,192 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-04 16:09:03,192 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد مهاره.xlsx
+2026-07-04 16:09:03,192 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد الشركه.xlsx
+2026-07-04 16:09:03,267 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_full_report_20260704_160903.xlsx
+2026-07-04 16:09:03,292 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (54023 صف)
+2026-07-04 16:15:27,254 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (54023 rows)
+2026-07-04 16:15:27,277 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (54023 صف)
+2026-07-04 16:21:51,758 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 16:21:51,771 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (54023 صف) — عتبة: 7 يوم
+2026-07-04 16:28:21,812 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 16:28:21,813 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 16:28:25,151 [INFO] ExcelWriter — ✅ الإضافة sheet written (1079 rows)
+2026-07-04 16:28:27,721 [INFO] ExcelWriter — ✅ التسوية sheet written (1079 rows)
+2026-07-04 16:35:46,389 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (54023 rows)
+2026-07-04 16:35:46,408 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (54023 صف)
+2026-07-04 16:44:05,050 [INFO] ExcelWriter — ✅ الجدولة sheet written (54023 rows)
+2026-07-04 16:44:05,064 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (54023 صف)
+2026-07-04 16:55:23,290 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 16:55:38,717 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 16:55:38,800 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 16:55:38,808 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 16:55:38,822 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 16:55:38,840 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 16:55:38,850 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 16:55:38,858 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 16:55:39,346 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 16:55:39,346 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 16:55:39,426 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-04 16:55:39,426 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 16:55:39,473 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 16:55:39,473 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 16:55:39,529 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 16:55:39,529 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 16:55:39,543 [INFO] ExcelWriter — ✅ الإضافة sheet written (0 rows)
+2026-07-04 16:55:39,561 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-04 16:55:39,606 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (10 rows)
+2026-07-04 16:55:39,606 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 16:55:39,658 [INFO] ExcelWriter — ✅ الجدولة sheet written (8 rows)
+2026-07-04 16:55:39,658 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 16:55:39,708 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-04 16:55:39,709 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 16:55:39,762 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-04 16:55:39,767 [INFO] ExcelWriter — ✅ Dashboard sheet written
+2026-07-04 16:55:39,782 [INFO] ExcelWriter — ✅ Summary sheet written (36 KPIs)
+2026-07-04 16:55:39,926 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 16:56:18,794 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 16:56:18,856 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 16:56:18,863 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 16:56:18,868 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 16:56:18,880 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 16:56:18,891 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 16:56:18,900 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 16:56:19,184 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 16:56:19,185 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 16:56:19,266 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-04 16:56:19,267 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 16:56:19,316 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 16:56:19,316 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 16:56:19,365 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 16:56:19,365 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 16:56:19,379 [INFO] ExcelWriter — ✅ الإضافة sheet written (0 rows)
+2026-07-04 16:56:19,398 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-04 16:56:19,446 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (10 rows)
+2026-07-04 16:56:19,446 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 16:56:19,502 [INFO] ExcelWriter — ✅ الجدولة sheet written (8 rows)
+2026-07-04 16:56:19,502 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 16:56:19,550 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-04 16:56:19,550 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 16:56:19,600 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-04 16:56:19,605 [INFO] ExcelWriter — ✅ Dashboard sheet written
+2026-07-04 16:56:19,617 [INFO] ExcelWriter — ✅ Summary sheet written (36 KPIs)
+2026-07-04 16:56:19,737 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 16:57:10,387 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 16:57:10,399 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 16:57:10,457 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 16:57:10,464 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 16:57:10,470 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 16:57:10,482 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 16:57:10,491 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 16:57:10,500 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 16:57:10,795 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 16:57:10,796 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 16:57:10,877 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-04 16:57:10,877 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 16:57:10,923 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 16:57:10,923 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 16:57:10,970 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 16:57:10,970 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 16:57:10,984 [INFO] ExcelWriter — ✅ الإضافة sheet written (0 rows)
+2026-07-04 16:57:11,003 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-04 16:57:11,050 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (10 rows)
+2026-07-04 16:57:11,051 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 16:57:11,101 [INFO] ExcelWriter — ✅ الجدولة sheet written (8 rows)
+2026-07-04 16:57:11,101 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 16:57:11,149 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-04 16:57:11,149 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 16:57:11,206 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-04 16:57:11,212 [INFO] ExcelWriter — ✅ Dashboard sheet written
+2026-07-04 16:57:11,225 [INFO] ExcelWriter — ✅ Summary sheet written (36 KPIs)
+2026-07-04 16:57:11,357 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 17:07:24,504 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 17:07:24,511 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 17:07:24,564 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 17:07:24,571 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 17:07:24,575 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 17:07:24,586 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 17:07:24,593 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 17:07:24,600 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 17:07:24,889 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 17:07:24,890 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 17:07:24,973 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-04 17:07:24,973 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 17:07:25,018 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 17:07:25,018 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 17:07:25,065 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 17:07:25,065 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 17:07:25,078 [INFO] ExcelWriter — ✅ الإضافة sheet written (0 rows)
+2026-07-04 17:07:25,096 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-04 17:07:25,142 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (10 rows)
+2026-07-04 17:07:25,142 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 17:07:25,190 [INFO] ExcelWriter — ✅ الجدولة sheet written (8 rows)
+2026-07-04 17:07:25,190 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 17:07:25,238 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-04 17:07:25,239 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 17:07:25,286 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-04 17:07:25,290 [INFO] ExcelWriter — ✅ Dashboard sheet written
+2026-07-04 17:07:25,302 [INFO] ExcelWriter — ✅ Summary sheet written (36 KPIs)
+2026-07-04 17:07:25,430 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 17:08:48,463 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 17:08:48,470 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 17:08:48,523 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 17:08:48,529 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 17:08:48,534 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 17:08:48,543 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 17:08:48,552 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 17:08:48,558 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 17:08:48,848 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 17:08:48,849 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 17:08:48,928 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-04 17:08:48,928 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 17:08:48,972 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 17:08:48,972 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 17:08:49,019 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 17:08:49,019 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 17:08:49,032 [INFO] ExcelWriter — ✅ الإضافة sheet written (0 rows)
+2026-07-04 17:08:49,050 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-04 17:08:49,095 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (10 rows)
+2026-07-04 17:08:49,095 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 17:08:49,148 [INFO] ExcelWriter — ✅ الجدولة sheet written (8 rows)
+2026-07-04 17:08:49,148 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 17:08:49,194 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-04 17:08:49,194 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 17:08:49,241 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-04 17:08:49,261 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-04 17:08:49,274 [INFO] ExcelWriter — ✅ Summary sheet written (36 KPIs)
+2026-07-04 17:08:49,404 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 17:13:49,161 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 17:13:49,168 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 17:13:49,220 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 17:13:49,226 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 17:13:49,231 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 17:13:49,241 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 17:13:49,249 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 17:13:49,255 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 17:13:49,531 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 17:13:49,531 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 17:13:49,610 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-04 17:13:49,610 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 17:13:49,657 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 17:13:49,657 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 17:13:49,702 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 17:13:49,702 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 17:13:49,715 [INFO] ExcelWriter — ✅ الإضافة sheet written (0 rows)
+2026-07-04 17:13:49,737 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-04 17:13:49,781 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (10 rows)
+2026-07-04 17:13:49,781 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 17:13:49,829 [INFO] ExcelWriter — ✅ الجدولة sheet written (8 rows)
+2026-07-04 17:13:49,829 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 17:13:49,876 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-04 17:13:49,876 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 17:13:49,924 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-04 17:13:49,945 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-04 17:13:49,958 [INFO] ExcelWriter — ✅ Summary sheet written (36 KPIs)
+2026-07-04 17:13:50,092 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 17:15:21,033 [INFO] Application — 🚀 تشغيل النظام
+2026-07-04 17:16:26,779 [INFO] Application — تم اختيار المهمة: 4
+2026-07-04 17:16:35,678 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-04 17:16:35,678 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-04 17:16:35,678 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-04 17:16:35,934 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.28 ثانية
+2026-07-04 17:16:35,935 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 17:17:13,608 [INFO] Application — 🚀 تشغيل النظام
+2026-07-04 17:17:16,664 [INFO] Application — تم اختيار المهمة: 8
+2026-07-04 22:15:35,040 [INFO] Application — 🚀 تشغيل النظام
+2026-07-04 22:15:38,300 [INFO] Application — تم اختيار المهمة: 4
+2026-07-04 22:15:50,689 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-04 22:15:50,689 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-04 22:15:50,689 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-04 22:15:51,274 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 2.54 ثانية
+2026-07-04 22:15:51,275 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 22:15:57,926 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 27, falling back to string
+2026-07-04 22:15:57,926 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 28, falling back to string
+2026-07-04 22:15:57,926 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 29, falling back to string
+2026-07-04 22:15:57,956 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: سداد مهاره.xlsx (1120 صف) في 0.06 ثانية
+2026-07-04 22:15:57,956 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد مهاره.xlsx
+2026-07-04 22:16:03,509 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: سداد الشركه.xlsx (1079 صف) في 0.03 ثانية
+2026-07-04 22:16:03,510 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد الشركه.xlsx
+2026-07-04 22:16:06,143 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 22:16:06,144 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد مهاره.xlsx
+2026-07-04 22:16:06,144 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد الشركه.xlsx
+2026-07-04 22:16:06,274 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_payments_20260704_221606.xlsx
+2026-07-04 22:16:06,292 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 22:16:06,302 [ERROR] Application — خطأ أثناء التحليل
+Traceback (most recent call last):
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\gui\app.py", line 320, in _run_analysis
+    r = PaymentsModule().run(portfolio, maharah, company)
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\modules\module4_payments.py", line 66, in run
+    step1 = self._step1_addition(portfolio, maharah, company)
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\modules\module4_payments.py", line 95, in _step1_addition
+    company_cleaned = company.with_columns(
+        pl.col(amt_col_company)
+    ...<4 lines>...
+        .alias(amt_col_company)
+    )
+  File "C:\Users\dell\anaconda3\Lib\site-packages\polars\dataframe\frame.py", line 10650, in with_columns
+    .collect(optimizations=QueryOptFlags._eager())
+     ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dell\anaconda3\Lib\site-packages\polars\_utils\deprecation.py", line 97, in wrapper
+    return function(*args, **kwargs)
+  File "C:\Users\dell\anaconda3\Lib\site-packages\polars\lazyframe\opt_flags.py", line 344, in wrapper
+    return function(*args, **kwargs)
+  File "C:\Users\dell\anaconda3\Lib\site-packages\polars\lazyframe\frame.py", line 2630, in collect
+    return wrap_df(ldf.collect(engine, callback))
+                   ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+polars.exceptions.InvalidOperationError: expected String type, got: f64
+2026-07-04 23:14:40,985 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 23:14:41,030 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:14:41,088 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:14:41,098 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:14:41,113 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:14:41,132 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:14:41,141 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:14:41,413 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 23:14:51,836 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 23:14:51,842 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:14:51,895 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:14:51,901 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:14:51,910 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:14:51,922 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:14:51,930 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:14:52,193 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 23:15:22,754 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 23:15:22,760 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:15:22,813 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:15:22,819 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:15:22,837 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:15:22,846 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:15:22,858 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:15:22,866 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:15:23,118 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 23:15:23,118 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:15:23,210 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-04 23:15:23,210 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:15:23,254 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 23:15:23,254 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:15:23,300 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 23:15:23,300 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:15:23,334 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-04 23:15:23,355 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-04 23:15:23,355 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-04 23:15:23,356 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:15:23,418 [INFO] ExcelWriter — ✅ الجدولة sheet written (10 rows)
+2026-07-04 23:15:23,418 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:15:23,466 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-04 23:15:23,466 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:15:23,527 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-04 23:15:23,549 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-04 23:15:23,564 [INFO] ExcelWriter — ✅ Summary sheet written (37 KPIs)
+2026-07-04 23:15:23,703 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 23:16:37,811 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 23:16:37,817 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:16:37,869 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:16:37,875 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:16:37,880 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:16:37,888 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:16:37,896 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:16:37,903 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:16:38,172 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 23:16:38,173 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:16:38,250 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-04 23:16:38,251 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:16:38,296 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 23:16:38,296 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:16:38,342 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 23:16:38,342 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:16:38,376 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-04 23:16:38,396 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-04 23:16:38,396 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-04 23:16:38,396 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:16:38,454 [INFO] ExcelWriter — ✅ الجدولة sheet written (10 rows)
+2026-07-04 23:16:38,454 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:16:38,503 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-04 23:16:38,503 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:16:38,551 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-04 23:16:38,573 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-04 23:16:38,586 [INFO] ExcelWriter — ✅ Summary sheet written (37 KPIs)
+2026-07-04 23:16:38,714 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 23:17:54,912 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 23:17:54,918 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:17:54,970 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:17:54,976 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:17:54,981 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:17:55,000 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:17:55,028 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:17:55,035 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:17:55,302 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 23:17:55,303 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:17:55,380 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-04 23:17:55,380 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:17:55,424 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 23:17:55,424 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:17:55,469 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 23:17:55,469 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:17:55,502 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-04 23:17:55,522 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-04 23:17:55,522 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-04 23:17:55,522 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:18:10,309 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 23:18:10,316 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:18:10,369 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:18:10,375 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:18:10,381 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:18:10,391 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:18:10,405 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:18:10,412 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:18:10,667 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 23:18:10,667 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:18:10,743 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-04 23:18:10,743 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:18:10,787 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 23:18:10,788 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:18:10,846 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 23:18:10,846 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:18:10,878 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-04 23:18:10,898 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-04 23:18:10,898 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-04 23:18:10,899 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:18:28,640 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 23:18:28,646 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:18:28,698 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:18:28,704 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:18:28,709 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:18:28,720 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:18:28,732 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:18:28,739 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:18:28,986 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 23:18:28,987 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:18:29,067 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-04 23:18:29,067 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:18:29,112 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 23:18:29,112 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:18:29,160 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 23:18:29,160 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:18:29,195 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-04 23:18:29,216 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-04 23:18:29,216 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-04 23:18:29,216 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:18:41,420 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 23:18:41,426 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:18:41,481 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:18:41,487 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:18:41,492 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:18:41,500 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:18:41,510 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:18:41,517 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:18:41,773 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 23:18:41,773 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:18:41,851 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-04 23:18:41,851 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:18:41,896 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 23:18:41,896 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:18:41,943 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 23:18:41,943 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:18:41,978 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-04 23:18:42,000 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-04 23:18:42,000 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-04 23:18:42,000 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:18:42,068 [INFO] ExcelWriter — ✅ الجدولة sheet written (10 rows, 5 pivots, 4 charts)
+2026-07-04 23:18:42,068 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:18:42,115 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-04 23:18:42,115 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:18:42,165 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-04 23:18:42,187 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-04 23:18:42,200 [INFO] ExcelWriter — ✅ Summary sheet written (37 KPIs)
+2026-07-04 23:18:42,320 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 23:19:59,871 [INFO] Application — 🚀 تشغيل النظام
+2026-07-04 23:20:10,613 [INFO] Application — تم اختيار المهمة: 3
+2026-07-04 23:24:12,475 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 23:24:12,482 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:24:12,534 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:24:12,550 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:24:12,578 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:24:12,585 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:24:12,596 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:24:12,602 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:24:12,874 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 23:24:12,874 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:24:12,950 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-04 23:24:12,950 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:24:12,996 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 23:24:12,997 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:24:13,071 [INFO] ExcelWriter — ✅ الإهمال sheet written (10 rows, pivots + charts)
+2026-07-04 23:24:13,071 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:24:13,106 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-04 23:24:13,123 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-04 23:24:13,124 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-04 23:24:13,124 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:24:13,190 [INFO] ExcelWriter — ✅ الجدولة sheet written (10 rows, 5 pivots, 4 charts)
+2026-07-04 23:24:13,190 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:24:13,239 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-04 23:24:13,239 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:24:13,287 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-04 23:24:13,309 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-04 23:24:13,323 [INFO] ExcelWriter — ✅ Summary sheet written (37 KPIs)
+2026-07-04 23:24:13,479 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 23:26:12,794 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 23:26:12,800 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:26:12,853 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:26:12,859 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:26:12,871 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:26:12,879 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:26:12,889 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:26:12,895 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:26:13,153 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 23:26:13,154 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:26:13,231 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-04 23:26:13,231 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:26:13,278 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 23:26:13,278 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:26:13,351 [INFO] ExcelWriter — ✅ الإهمال sheet written (10 rows, pivots + charts)
+2026-07-04 23:26:13,351 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:26:13,387 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-04 23:26:13,409 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-04 23:26:13,409 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-04 23:26:13,409 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:26:13,474 [INFO] ExcelWriter — ✅ الجدولة sheet written (10 rows, 5 pivots, 4 charts)
+2026-07-04 23:26:13,475 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:26:13,522 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-04 23:26:13,522 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:26:13,571 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-04 23:26:13,592 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-04 23:26:13,606 [INFO] ExcelWriter — ✅ Summary sheet written (37 KPIs)
+2026-07-04 23:26:13,729 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 23:27:54,266 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (5 صف) — عتبة: 7 يوم
+2026-07-04 23:27:54,302 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:27:54,313 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (5 صف)
+2026-07-04 23:27:54,574 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_runtime_test.xlsx
+2026-07-04 23:29:45,687 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (5 صف) — عتبة: 7 يوم
+2026-07-04 23:29:45,707 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:29:45,718 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (5 صف)
+2026-07-04 23:29:45,978 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (5 صف)
+2026-07-04 23:29:45,996 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (5 صف)
+2026-07-04 23:29:46,001 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (5 صف)
+2026-07-04 23:29:46,020 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (5 صف)
+2026-07-04 23:29:46,026 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_runtime_test.xlsx
+2026-07-04 23:30:04,272 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (1 صف)
+2026-07-04 23:30:04,285 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (1 صف)
+2026-07-04 23:30:04,290 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (1 صف)
+2026-07-04 23:30:04,295 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (1 صف)
+2026-07-04 23:31:25,044 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (5 صف)
+2026-07-04 23:31:25,068 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (5 صف)
+2026-07-04 23:31:25,074 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (5 صف) — عتبة: 7 يوم
+2026-07-04 23:31:25,089 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:31:25,100 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (5 صف)
+2026-07-04 23:31:25,110 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (5 صف)
+2026-07-04 23:31:25,116 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (5 صف)
+2026-07-04 23:31:25,366 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_runtime_test.xlsx
+2026-07-04 23:31:25,389 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (5 rows)
+2026-07-04 23:31:53,446 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (5 صف)
+2026-07-04 23:31:53,470 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (5 صف)
+2026-07-04 23:31:53,475 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (5 صف) — عتبة: 7 يوم
+2026-07-04 23:31:53,490 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:31:53,499 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (5 صف)
+2026-07-04 23:31:53,509 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (5 صف)
+2026-07-04 23:31:53,514 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (5 صف)
+2026-07-04 23:31:53,760 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_runtime_test.xlsx
+2026-07-04 23:31:53,783 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (5 rows)
+2026-07-04 23:31:53,813 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 23:31:53,863 [INFO] ExcelWriter — ✅ الإهمال sheet written (5 rows, pivots + charts)
+2026-07-04 23:31:53,865 [INFO] ExcelWriter — ✅ الإضافة sheet written (0 rows)
+2026-07-04 23:31:53,871 [INFO] ExcelWriter — ✅ التسوية sheet written (3 rows)
+2026-07-04 23:31:53,890 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (2 rows)
+2026-07-04 23:31:53,931 [INFO] ExcelWriter — ✅ الجدولة sheet written (5 rows, 5 pivots, 4 charts)
+2026-07-04 23:31:53,960 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (5 rows)
+2026-07-04 23:31:53,989 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (5 rows)
+2026-07-04 23:31:54,011 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-04 23:31:54,025 [INFO] ExcelWriter — ✅ Summary sheet written (37 KPIs)
+2026-07-04 23:31:54,181 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_runtime_test.xlsx
+2026-07-04 23:32:41,207 [INFO] Application — 🚀 تشغيل النظام
+2026-07-04 23:32:45,076 [INFO] Application — تم اختيار المهمة: 4
+2026-07-04 23:32:56,430 [INFO] Application — تم اختيار المهمة: 3
+2026-07-04 23:33:07,896 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-04 23:33:07,897 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-04 23:33:07,897 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-04 23:33:08,132 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.28 ثانية
+2026-07-04 23:33:08,132 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 23:33:10,785 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 23:33:10,881 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_neglect_20260704_233310.xlsx
+2026-07-04 23:33:10,890 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (54023 صف) — عتبة: 7 يوم
+2026-07-04 23:40:15,288 [ERROR] Application — خطأ أثناء التحليل
+Traceback (most recent call last):
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\gui\app.py", line 311, in _run_analysis
+    writer.write_neglect(
+    ~~~~~~~~~~~~~~~~~~~~^
+        r["data"],
+        ^^^^^^^^^^
+    ...<6 lines>...
+        r["pivot_days"],
+        ^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\export\excel_writer.py", line 348, in write_neglect
+    self._write_pivot_section(ws, pivot_portfolio, "حسب المحفظة", start_row, color="9b59b6", start_col=9)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\export\excel_writer.py", line 561, in _write_pivot_section
+    title_cell = ws.cell(row=start_row, column=start_col, value=f"📊 {section_title}")
+                 ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dell\anaconda3\Lib\site-packages\openpyxl\worksheet\worksheet.py", line 246, in cell
+    cell.value = value
+    ^^^^^^^^^^
+AttributeError: 'MergedCell' object attribute 'value' is read-only
+2026-07-04 23:43:58,004 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 23:43:58,011 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:43:58,065 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:43:58,071 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:43:58,084 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:43:58,092 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:43:58,102 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:43:58,108 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:44:28,689 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-04 23:44:28,694 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:44:28,749 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:44:28,755 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:44:28,768 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:44:28,776 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:44:28,786 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:44:28,793 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:44:29,052 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 23:44:29,052 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-04 23:44:29,128 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-04 23:44:29,129 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-04 23:44:29,172 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 23:44:29,173 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-04 23:44:29,248 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 23:44:29,249 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:44:29,283 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-04 23:44:29,301 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-04 23:44:29,302 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-04 23:44:29,302 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-04 23:44:29,368 [INFO] ExcelWriter — ✅ الجدولة sheet written
+2026-07-04 23:44:29,369 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-04 23:44:29,415 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-04 23:44:29,415 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-04 23:44:29,464 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-04 23:44:29,485 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-04 23:44:29,498 [INFO] ExcelWriter — ✅ Summary sheet written (37 KPIs)
+2026-07-04 23:44:29,630 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-04 23:44:36,700 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (5 صف)
+2026-07-04 23:44:36,724 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (5 صف)
+2026-07-04 23:44:36,729 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (5 صف) — عتبة: 7 يوم
+2026-07-04 23:44:36,744 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-04 23:44:36,767 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (5 صف)
+2026-07-04 23:44:36,778 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (5 صف)
+2026-07-04 23:44:36,783 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (5 صف)
+2026-07-04 23:44:37,034 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_runtime_test.xlsx
+2026-07-04 23:44:37,059 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (5 rows)
+2026-07-04 23:44:37,089 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-04 23:44:37,136 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 23:44:37,139 [INFO] ExcelWriter — ✅ الإضافة sheet written (0 rows)
+2026-07-04 23:44:37,145 [INFO] ExcelWriter — ✅ التسوية sheet written (3 rows)
+2026-07-04 23:44:37,163 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (2 rows)
+2026-07-04 23:44:37,204 [INFO] ExcelWriter — ✅ الجدولة sheet written
+2026-07-04 23:44:37,233 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (5 rows)
+2026-07-04 23:44:37,264 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (5 rows)
+2026-07-04 23:44:37,285 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-04 23:44:37,298 [INFO] ExcelWriter — ✅ Summary sheet written (37 KPIs)
+2026-07-04 23:44:37,437 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_runtime_test.xlsx
+2026-07-04 23:45:52,171 [INFO] Application — 🚀 تشغيل النظام
+2026-07-04 23:45:54,519 [INFO] Application — تم اختيار المهمة: 3
+2026-07-04 23:46:04,451 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-04 23:46:04,451 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-04 23:46:04,452 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-04 23:46:04,678 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.25 ثانية
+2026-07-04 23:46:04,679 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 23:46:06,563 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-04 23:46:06,630 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_neglect_20260704_234606.xlsx
+2026-07-04 23:46:06,650 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (54023 صف) — عتبة: 7 يوم
+2026-07-04 23:53:07,523 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-04 23:53:07,547 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 3 — الإهمال)
+2026-07-04 23:53:07,550 [INFO] ExcelWriter — ✅ Summary sheet written (6 KPIs)
+2026-07-04 23:53:28,984 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_neglect_20260704_234606.xlsx
+2026-07-10 18:19:04,638 [INFO] Application — 🚀 تشغيل النظام
+2026-07-10 18:19:11,007 [INFO] Application — تم اختيار المهمة: 7
+2026-07-10 18:19:33,751 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 18:19:33,751 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 18:19:33,751 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 18:19:34,568 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 3.39 ثانية
+2026-07-10 18:19:34,573 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-10 18:19:42,083 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: وعود السداد.xlsx (2031 صف) في 0.10 ثانية
+2026-07-10 18:19:42,084 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-10 18:19:48,343 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 27, falling back to string
+2026-07-10 18:19:48,343 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 28, falling back to string
+2026-07-10 18:19:48,343 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 29, falling back to string
+2026-07-10 18:19:48,380 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: سداد مهاره.xlsx (1120 صف) في 0.07 ثانية
+2026-07-10 18:19:48,381 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد مهاره.xlsx
+2026-07-10 18:19:50,006 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-10 18:19:50,006 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-10 18:19:50,006 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): سداد مهاره.xlsx
+2026-07-10 18:19:50,203 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_targets_20260710_181950.xlsx
+2026-07-10 18:19:50,250 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (54023 صف)
+2026-07-10 18:19:50,258 [ERROR] Application — خطأ أثناء التحليل
+Traceback (most recent call last):
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\gui\app.py", line 348, in _run_analysis
+    r = TargetCustomersModule().run(portfolio, promise, maharah)
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\modules\module7_targets.py", line 38, in run
+    df = self._enrich_payments(df, maharah)
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\modules\module7_targets.py", line 77, in _enrich_payments
+    sums = Matcher.sumif(maharah, "رقم الحساب", "مبلغ السداد", df["رقم الحساب"])
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dell\Downloads\فايلات مهاره\STC_System\core\matcher.py", line 106, in sumif
+    .collect()
+     ~~~~~~~^^
+  File "C:\Users\dell\anaconda3\Lib\site-packages\polars\_utils\deprecation.py", line 97, in wrapper
+    return function(*args, **kwargs)
+  File "C:\Users\dell\anaconda3\Lib\site-packages\polars\lazyframe\opt_flags.py", line 344, in wrapper
+    return function(*args, **kwargs)
+  File "C:\Users\dell\anaconda3\Lib\site-packages\polars\lazyframe\frame.py", line 2630, in collect
+    return wrap_df(ldf.collect(engine, callback))
+                   ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+polars.exceptions.InvalidOperationError: expected String type, got: f64
+
+Resolved plan until failure:
+
+	---> FAILED HERE RESOLVING 'group_by' <---
+SELECT [col("رقم الحساب"), col("مبلغ السداد").str.replace([",", ""]).str.strip_chars([null]).cast(Float64).fill_null([dyn float: 0]).alias("_val")]
+  DF ["EmpSadad_Id", "حالة الحساب", "الجهة", "نوع المديونية", ...]; PROJECT */30 COLUMNS
+
+This error occurred with the following context stack:
+	[1] 'select' failed
+	[2] 'select'
+	[3] 'group_by'
+
+2026-07-10 18:22:19,128 [INFO] Application — 🚀 تشغيل النظام
+2026-07-10 19:14:01,981 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-10 19:14:02,069 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 19:14:03,406 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 19:14:03,429 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-10 19:14:03,451 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 19:14:03,469 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 19:14:03,492 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 19:14:03,503 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 19:14:04,649 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 19:14:04,650 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 19:14:06,044 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-10 19:14:06,044 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 19:14:06,094 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-10 19:14:06,094 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-10 19:14:06,173 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-10 19:14:06,173 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 19:14:06,207 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-10 19:14:06,225 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-10 19:14:06,225 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-10 19:14:06,225 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 19:14:06,295 [INFO] ExcelWriter — ✅ الجدولة sheet written
+2026-07-10 19:14:06,295 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 19:14:06,341 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-10 19:14:06,341 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 19:14:06,395 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-10 19:14:06,420 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-10 19:14:06,441 [INFO] ExcelWriter — ✅ Summary sheet written (40 KPIs)
+2026-07-10 19:14:06,606 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 19:15:02,475 [INFO] Application — 🚀 تشغيل النظام
+2026-07-10 19:15:05,480 [INFO] Application — تم اختيار المهمة: 1
+2026-07-10 19:15:17,888 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 19:15:17,888 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 19:15:17,888 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 19:15:18,264 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.55 ثانية
+2026-07-10 19:15:18,264 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-10 19:15:22,582 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: وعود السداد.xlsx (2031 صف) في 0.06 ثانية
+2026-07-10 19:15:22,583 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-10 19:15:23,906 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-10 19:15:23,906 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-10 19:15:24,004 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_system_errors_20260710_191524.xlsx
+2026-07-10 19:15:24,024 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (54023 صف)
+2026-07-10 19:22:09,370 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (54023 rows)
+2026-07-10 19:22:09,403 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 1 — أخطاء النظام)
+2026-07-10 19:22:09,409 [INFO] ExcelWriter — ✅ Summary sheet written (11 KPIs)
+2026-07-10 19:22:32,997 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_system_errors_20260710_191524.xlsx
+2026-07-10 19:31:43,482 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-10 19:31:43,502 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 19:31:44,804 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 19:31:44,814 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-10 19:31:44,833 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 19:31:44,843 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 19:31:44,855 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 19:31:44,862 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 19:31:45,274 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 19:31:45,275 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 19:31:46,665 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-10 19:31:46,665 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 19:31:46,722 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-10 19:31:46,723 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-10 19:31:46,798 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-10 19:31:46,798 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 19:31:46,831 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-10 19:31:46,848 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-10 19:31:46,849 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-10 19:31:46,849 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 19:31:46,913 [INFO] ExcelWriter — ✅ الجدولة sheet written
+2026-07-10 19:31:46,914 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 19:31:46,960 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-10 19:31:46,960 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 19:31:47,021 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-10 19:31:47,043 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-10 19:31:47,057 [INFO] ExcelWriter — ✅ Summary sheet written (40 KPIs)
+2026-07-10 19:31:47,182 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 19:34:28,596 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-10 19:34:28,605 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 19:34:29,917 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 19:34:29,924 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-10 19:34:29,937 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 19:34:29,944 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 19:34:29,954 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 19:34:29,961 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 19:34:30,224 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 19:34:30,225 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 19:34:31,613 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-10 19:34:31,613 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 19:34:31,667 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-10 19:34:31,667 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-10 19:34:31,844 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-10 19:34:31,844 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 19:34:31,887 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-10 19:34:31,910 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-10 19:34:31,911 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-10 19:34:31,911 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 19:34:31,988 [INFO] ExcelWriter — ✅ الجدولة sheet written
+2026-07-10 19:34:31,988 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 19:34:32,039 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-10 19:34:32,040 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 19:34:32,106 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-10 19:34:32,143 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-10 19:34:32,171 [INFO] ExcelWriter — ✅ Summary sheet written (40 KPIs)
+2026-07-10 19:34:32,381 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 19:37:04,476 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-10 19:37:04,485 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 19:37:13,686 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 19:37:13,718 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-10 19:37:13,817 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 19:37:13,829 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 19:37:13,847 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 19:37:13,854 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 19:37:14,350 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 19:37:14,351 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 19:37:21,917 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-10 19:37:21,917 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 19:37:21,963 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-10 19:37:21,964 [INFO] Module3_Neglect — ▶ تحليل الإهمال (Polars) (10 صف) — عتبة: 7 يوم
+2026-07-10 19:37:22,038 [INFO] ExcelWriter — ✅ الإهمال sheet written
+2026-07-10 19:37:22,038 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 19:37:22,072 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-10 19:37:22,089 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-10 19:37:22,090 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-10 19:37:22,090 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 19:37:22,159 [INFO] ExcelWriter — ✅ الجدولة sheet written
+2026-07-10 19:37:22,159 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 19:37:22,205 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-10 19:37:22,205 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 19:37:22,254 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-10 19:37:22,276 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-10 19:37:22,297 [INFO] ExcelWriter — ✅ Summary sheet written (37 KPIs)
+2026-07-10 19:37:22,445 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 19:38:35,035 [INFO] Application — 🚀 تشغيل النظام
+2026-07-10 19:38:37,715 [INFO] Application — تم اختيار المهمة: 1
+2026-07-10 19:38:49,393 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 19:38:49,393 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 19:38:49,393 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 19:38:49,687 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.39 ثانية
+2026-07-10 19:38:49,703 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-10 19:38:53,135 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: وعود السداد.xlsx (2031 صف) في 0.05 ثانية
+2026-07-10 19:38:53,135 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-10 19:38:55,055 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-10 19:38:55,055 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-10 19:38:55,144 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_system_errors_20260710_193855.xlsx
+2026-07-10 19:38:55,162 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (54023 صف)
+2026-07-10 20:20:56,420 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-10 20:20:56,446 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:21:03,882 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:21:03,914 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:21:03,940 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:21:03,950 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:21:03,971 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:21:03,980 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:21:04,461 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:21:04,462 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:21:12,163 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-10 20:21:12,164 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:21:12,210 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-10 20:21:12,210 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:21:12,287 [INFO] ExcelWriter — ✅ الإهمال sheets written
+2026-07-10 20:21:12,287 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:21:12,321 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-10 20:21:12,339 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-10 20:21:12,340 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-10 20:21:12,340 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:21:12,405 [INFO] ExcelWriter — ✅ الجدولة sheet written
+2026-07-10 20:21:12,406 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:21:12,453 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-10 20:21:12,453 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:21:12,502 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-10 20:21:12,523 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-10 20:21:12,538 [INFO] ExcelWriter — ✅ Summary sheet written (36 KPIs)
+2026-07-10 20:21:12,677 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:21:47,906 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-10 20:21:47,912 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:21:55,143 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:21:55,150 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:21:55,162 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:21:55,170 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:21:55,180 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:21:55,186 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:21:55,425 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:21:55,426 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:22:03,007 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-10 20:22:03,007 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:22:03,051 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-10 20:22:03,051 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:22:03,128 [INFO] ExcelWriter — ✅ الإهمال sheets written
+2026-07-10 20:22:03,129 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:22:03,163 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-10 20:22:03,182 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-10 20:22:03,182 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-10 20:22:03,182 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:22:03,248 [INFO] ExcelWriter — ✅ الجدولة sheet written
+2026-07-10 20:22:03,248 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:22:03,293 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-10 20:22:03,293 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:22:03,341 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-10 20:22:03,362 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-10 20:22:03,375 [INFO] ExcelWriter — ✅ Summary sheet written (36 KPIs)
+2026-07-10 20:22:03,504 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:23:25,049 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-10 20:23:25,055 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:23:32,145 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:23:32,154 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:23:32,169 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:23:32,176 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:23:32,187 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:23:32,193 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:23:32,435 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:23:32,435 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:23:39,934 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-10 20:23:39,934 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:23:39,983 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-10 20:23:39,983 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:23:40,060 [INFO] ExcelWriter — ✅ الإهمال sheets written
+2026-07-10 20:23:40,061 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:23:40,097 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-10 20:23:40,115 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-10 20:23:40,115 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-10 20:23:40,115 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:23:40,192 [INFO] ExcelWriter — ✅ الجدولة sheet written
+2026-07-10 20:23:40,192 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:23:40,251 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-10 20:23:40,251 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:23:40,301 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-10 20:23:40,326 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-10 20:23:40,340 [INFO] ExcelWriter — ✅ Summary sheet written (36 KPIs)
+2026-07-10 20:23:40,461 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:24:14,638 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-10 20:24:14,659 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:24:21,675 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:24:21,681 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:24:21,694 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:24:21,702 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:24:21,712 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:24:21,718 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:24:21,952 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:24:21,953 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:24:29,456 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-10 20:24:29,457 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:24:29,500 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-10 20:24:29,500 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:24:29,570 [INFO] ExcelWriter — ✅ الإهمال sheets written
+2026-07-10 20:24:29,570 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:24:29,607 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-10 20:24:29,624 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-10 20:24:29,624 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-10 20:24:29,624 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:24:29,691 [INFO] ExcelWriter — ✅ الجدولة sheet written
+2026-07-10 20:24:29,691 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:24:29,737 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-10 20:24:29,737 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:24:29,786 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-10 20:24:29,807 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-10 20:24:29,820 [INFO] ExcelWriter — ✅ Summary sheet written (36 KPIs)
+2026-07-10 20:24:29,957 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:25:20,168 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-10 20:25:20,174 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:25:27,119 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:25:27,126 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:25:27,140 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:25:27,147 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:25:27,157 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:25:27,164 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:25:27,427 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:25:27,428 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:25:34,884 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-10 20:25:34,884 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:25:34,932 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-10 20:25:34,932 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:25:35,005 [INFO] ExcelWriter — ✅ الإهمال sheets written
+2026-07-10 20:25:35,006 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:25:35,041 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-10 20:25:35,059 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-10 20:25:35,059 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-10 20:25:35,059 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:25:35,132 [INFO] ExcelWriter — ✅ الجدولة sheet written
+2026-07-10 20:25:35,132 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:25:35,181 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-10 20:25:35,181 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:25:35,231 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-10 20:25:35,253 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-10 20:25:35,266 [INFO] ExcelWriter — ✅ Summary sheet written (36 KPIs)
+2026-07-10 20:25:35,400 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:27:14,857 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-10 20:27:14,864 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:27:21,851 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:27:21,858 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:27:21,884 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:27:21,893 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:27:21,904 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:27:21,911 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:27:22,162 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:27:22,162 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:27:29,608 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-10 20:27:29,608 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:27:29,654 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-10 20:27:29,654 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:27:29,730 [INFO] ExcelWriter — ✅ الإهمال sheets written
+2026-07-10 20:27:29,730 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:27:29,764 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-10 20:27:29,783 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-10 20:27:29,783 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-10 20:27:29,783 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:27:29,851 [INFO] ExcelWriter — ✅ الجدولة sheet written
+2026-07-10 20:27:29,851 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:27:29,900 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-10 20:27:29,900 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:27:29,951 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-10 20:27:29,974 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-10 20:27:29,988 [INFO] ExcelWriter — ✅ Summary sheet written (36 KPIs)
+2026-07-10 20:27:30,157 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:30:05,982 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-10 20:30:05,992 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:30:16,488 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:30:16,498 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:30:16,599 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:30:16,608 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:30:16,619 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:30:16,629 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:30:16,880 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:30:16,881 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:30:26,825 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-10 20:30:26,825 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:30:26,872 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-10 20:30:26,872 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:30:26,947 [INFO] ExcelWriter — ✅ الإهمال sheets written
+2026-07-10 20:30:26,947 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:30:26,985 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-10 20:30:27,002 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-10 20:30:27,002 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-10 20:30:27,002 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:30:27,112 [INFO] ExcelWriter — ✅ الجدولة sheet written
+2026-07-10 20:30:27,112 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:30:27,159 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-10 20:30:27,159 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:30:27,210 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-10 20:30:27,231 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-10 20:30:27,244 [INFO] ExcelWriter — ✅ Summary sheet written (36 KPIs)
+2026-07-10 20:30:27,381 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:31:08,598 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (1000 صف)
+2026-07-10 20:32:44,633 [INFO] numexpr.utils — NumExpr defaulting to 16 threads.
+2026-07-10 20:33:47,934 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (1000 صف)
+2026-07-10 20:33:57,416 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-10 20:33:57,423 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:33:57,436 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:33:57,441 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:33:57,453 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:33:57,461 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:33:57,471 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:33:57,477 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:33:57,741 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:33:57,742 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:33:57,789 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-10 20:33:57,789 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:33:57,836 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-10 20:33:57,837 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:33:57,909 [INFO] ExcelWriter — ✅ الإهمال sheets written
+2026-07-10 20:33:57,909 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:33:57,942 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-10 20:33:57,960 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-10 20:33:57,960 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-10 20:33:57,960 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:33:58,026 [INFO] ExcelWriter — ✅ الجدولة sheet written
+2026-07-10 20:33:58,026 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:33:58,074 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-10 20:33:58,074 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:33:58,123 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-10 20:33:58,144 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-10 20:33:58,157 [INFO] ExcelWriter — ✅ Summary sheet written (36 KPIs)
+2026-07-10 20:33:58,292 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:34:31,312 [INFO] Application — 🚀 تشغيل النظام
+2026-07-10 20:34:40,449 [INFO] Application — تم اختيار المهمة: 1
+2026-07-10 20:34:51,263 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 20:34:51,264 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 20:34:51,264 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 20:34:51,492 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.23 ثانية
+2026-07-10 20:34:51,492 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-10 20:34:57,389 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: وعود السداد.xlsx (2031 صف) في 0.04 ثانية
+2026-07-10 20:34:57,389 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-10 20:34:59,140 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-10 20:34:59,140 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): وعود السداد.xlsx
+2026-07-10 20:34:59,226 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_system_errors_20260710_203459.xlsx
+2026-07-10 20:34:59,248 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (54023 صف)
+2026-07-10 20:43:55,536 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10000 صف)
+2026-07-10 20:46:41,366 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-10 20:46:41,372 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:46:41,382 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:46:41,408 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:46:41,417 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:46:41,426 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:46:41,434 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:46:41,685 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:48:18,788 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-10 20:48:18,794 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:48:18,803 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:48:18,814 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:48:18,833 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:48:18,840 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:48:18,849 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:48:18,857 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:48:19,099 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:48:19,100 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:48:19,142 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-10 20:48:19,142 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:48:19,191 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-10 20:48:19,191 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:48:19,277 [INFO] ExcelWriter — ✅ الإهمال sheets written
+2026-07-10 20:48:19,277 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:48:19,310 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-10 20:48:19,328 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-10 20:48:19,329 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-10 20:48:19,329 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:48:19,486 [INFO] ExcelWriter — ✅ الجدولة sheet written
+2026-07-10 20:48:19,486 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:48:19,587 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-10 20:48:19,587 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:48:19,673 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-10 20:48:19,707 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-10 20:48:19,727 [INFO] ExcelWriter — ✅ Summary sheet written (36 KPIs)
+2026-07-10 20:48:20,069 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:54:20,839 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-10 20:54:20,849 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:54:20,874 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:54:20,893 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:54:20,924 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:54:20,947 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:54:20,975 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:54:21,369 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:55:41,239 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-10 20:55:41,252 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:55:41,271 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:55:41,285 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:55:41,308 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:55:41,324 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:55:41,342 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:55:41,357 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:55:41,784 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:55:41,785 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 20:55:41,854 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-10 20:55:41,854 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 20:55:41,922 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-10 20:55:41,923 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 20:55:42,049 [INFO] ExcelWriter — ✅ الإهمال sheets written
+2026-07-10 20:55:42,049 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 20:55:42,100 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-10 20:55:42,124 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-10 20:55:42,124 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-10 20:55:42,124 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 20:55:42,230 [INFO] ExcelWriter — ✅ الجدولة sheet written
+2026-07-10 20:55:42,230 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 20:55:42,318 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-10 20:55:42,318 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 20:55:42,454 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-10 20:55:42,485 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-10 20:55:42,505 [INFO] ExcelWriter — ✅ Summary sheet written (36 KPIs)
+2026-07-10 20:55:42,901 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 20:57:14,112 [INFO] Application — 🚀 تشغيل النظام
+2026-07-10 20:57:18,034 [INFO] Application — تم اختيار المهمة: 3
+2026-07-10 20:57:30,064 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 20:57:30,064 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 20:57:30,064 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 20:57:30,396 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.88 ثانية
+2026-07-10 20:57:30,397 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-10 20:57:32,035 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-10 20:57:32,227 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_neglect_20260710_205732.xlsx
+2026-07-10 20:57:32,242 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (54023 صف)
+2026-07-10 21:00:51,804 [INFO] ExcelWriter — ✅ الإهمال sheets written
+2026-07-10 21:00:51,848 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 3 — الإهمال)
+2026-07-10 21:00:51,853 [INFO] ExcelWriter — ✅ Summary sheet written (5 KPIs)
+2026-07-10 21:01:02,394 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_neglect_20260710_205732.xlsx
+2026-07-10 21:15:34,670 [INFO] Matcher — ربط البيانات بالاعتماد على: رقم الحساب ↔ رقم الحساب
+2026-07-10 21:15:34,680 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 21:15:34,699 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 21:15:34,720 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 21:15:34,764 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 21:15:34,783 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 21:15:34,803 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 21:15:34,815 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 21:15:35,228 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 21:15:35,229 [INFO] Module1_Errors — ▶ بدء تحليل أخطاء النظام (Polars) (10 صف)
+2026-07-10 21:15:35,295 [INFO] ExcelWriter — ✅ اخطاء النظام sheet written (10 rows)
+2026-07-10 21:15:35,295 [INFO] Module2_Contact — ▶ تحليل حالة التوصل (Polars) (10 صف)
+2026-07-10 21:15:35,366 [INFO] ExcelWriter — ✅ التوصل sheet written
+2026-07-10 21:15:35,366 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (10 صف)
+2026-07-10 21:15:35,520 [INFO] ExcelWriter — ✅ الإهمال sheets written
+2026-07-10 21:15:35,520 [INFO] Module4_Payments — ▶ تحليل السدادات والتسوية (Polars)
+2026-07-10 21:15:35,568 [INFO] ExcelWriter — ✅ الإضافة sheet written (10 rows)
+2026-07-10 21:15:35,599 [INFO] ExcelWriter — ✅ التسوية sheet written (10 rows)
+2026-07-10 21:15:35,599 [INFO] ExcelWriter — ✅ الحذف والتعديل sheet written (0 rows)
+2026-07-10 21:15:35,600 [INFO] Module5_Scheduling — ▶ تحليل الجدولة (Polars) (10 صف)
+2026-07-10 21:15:35,709 [INFO] ExcelWriter — ✅ الجدولة sheet written
+2026-07-10 21:15:35,709 [INFO] Module6_Withdrawal — ▶ تحليل السحب والتدوير (Polars) (10 صف)
+2026-07-10 21:15:35,800 [INFO] ExcelWriter — ✅ السحب والتدوير sheet written (10 rows)
+2026-07-10 21:15:35,801 [INFO] Module7_Targets — ▶ تحليل العملاء المستهدفة (Polars) (10 صف)
+2026-07-10 21:15:35,909 [INFO] ExcelWriter — ✅ العملاء المستهدفة sheet written (10 rows)
+2026-07-10 21:15:35,943 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 8 — تقرير العمليات الكامل)
+2026-07-10 21:15:35,965 [INFO] ExcelWriter — ✅ Summary sheet written (36 KPIs)
+2026-07-10 21:15:36,397 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\AppData\Local\Temp\stc_test.xlsx
+2026-07-10 21:23:54,778 [INFO] Application — 🚀 تشغيل النظام
+2026-07-10 21:23:57,683 [INFO] Application — تم اختيار المهمة: 3
+2026-07-10 21:24:07,880 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 21:24:07,880 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 21:24:07,880 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 21:24:08,196 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.86 ثانية
+2026-07-10 21:24:08,197 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-10 21:24:09,174 [INFO] STC_OPS — ⚡ استرداد الملف من الذاكرة المؤقتة (Smart Cache): المحفظه الموزعه.xlsx
+2026-07-10 21:24:09,320 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_neglect_20260710_212409.xlsx
+2026-07-10 21:24:09,343 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (54023 صف)
+2026-07-10 21:27:42,476 [INFO] ExcelWriter — ✅ الإهمال sheets written
+2026-07-10 21:27:42,511 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 3 — الإهمال)
+2026-07-10 21:27:42,518 [INFO] ExcelWriter — ✅ Summary sheet written (5 KPIs)
+2026-07-10 21:27:53,623 [INFO] ExcelWriter — 💾 Workbook saved → C:\Users\dell\Downloads\فايلات مهاره\STC_System\..\output\STC_Ops_neglect_20260710_212409.xlsx
+2026-07-10 21:50:35,193 [INFO] Application — 🚀 تشغيل النظام
+2026-07-10 22:18:11,987 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 22:18:11,987 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 22:18:11,988 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 22:18:12,277 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.25 ثانية
+2026-07-10 22:18:27,901 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 22:18:27,901 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 22:18:27,901 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 22:18:28,170 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.23 ثانية
+2026-07-10 22:18:52,685 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 22:18:52,685 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 22:18:52,685 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 22:18:52,955 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.26 ثانية
+2026-07-10 22:18:52,955 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (54023 صف)
+2026-07-10 22:19:29,126 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 22:19:29,127 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 22:19:29,127 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 22:19:29,392 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.23 ثانية
+2026-07-10 22:19:29,392 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (54023 صف)
+2026-07-10 22:21:26,326 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 22:21:26,326 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 22:21:26,326 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 22:21:26,619 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.27 ثانية
+2026-07-10 22:21:55,117 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 22:21:55,117 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 22:21:55,117 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 22:21:55,389 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.26 ثانية
+2026-07-10 22:24:46,859 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 22:24:46,859 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 22:24:46,859 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 22:24:47,133 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.25 ثانية
+2026-07-10 22:24:47,134 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (54023 صف)
+2026-07-10 23:34:41,506 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 23:34:41,507 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 23:34:41,507 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 23:34:41,944 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 2.14 ثانية
+2026-07-10 23:34:41,947 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (54023 صف)
+2026-07-10 23:35:09,089 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 23:35:09,089 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 23:35:09,090 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 23:35:09,528 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 2.27 ثانية
+2026-07-10 23:35:09,531 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (54023 صف)
+2026-07-10 23:35:10,245 [INFO] ExcelWriter — 🗂  تهيئة ملف الإخراج: c:\Users\dell\Downloads\فايلات مهاره\test_neglect_speed.xlsx
+2026-07-10 23:35:29,737 [INFO] ExcelWriter — ✅ الإهمال sheets written
+2026-07-10 23:35:29,745 [INFO] ExcelWriter — ✅ Dashboard sheet written (task 3 — الإهمال)
+2026-07-10 23:35:29,748 [INFO] ExcelWriter — ✅ Summary sheet written (5 KPIs)
+2026-07-10 23:36:20,762 [INFO] ExcelWriter — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_neglect_speed.xlsx
+2026-07-10 23:43:13,823 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 23:43:13,823 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 23:43:13,823 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 23:43:14,163 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.33 ثانية
+2026-07-10 23:43:14,165 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (54023 صف)
+2026-07-10 23:43:14,425 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_xlsxwriter_neglect.xlsx
+2026-07-10 23:43:35,031 [INFO] ExcelWriterXL — ✅ الإهمال sheets written
+2026-07-10 23:43:35,046 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 3 — الإهمال)
+2026-07-10 23:43:35,048 [INFO] ExcelWriterXL — ✅ Summary sheet written (5 KPIs)
+2026-07-10 23:43:38,018 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_xlsxwriter_neglect.xlsx
+2026-07-10 23:44:48,367 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 23:44:48,367 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 23:44:48,367 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 23:44:48,690 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.30 ثانية
+2026-07-10 23:44:48,692 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (54023 صف)
+2026-07-10 23:44:48,938 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_xlsxwriter_neglect.xlsx
+2026-07-10 23:45:02,279 [INFO] ExcelWriterXL — ✅ الإهمال sheets written
+2026-07-10 23:45:02,280 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 3 — الإهمال)
+2026-07-10 23:45:02,281 [INFO] ExcelWriterXL — ✅ Summary sheet written (5 KPIs)
+2026-07-10 23:45:15,808 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_xlsxwriter_neglect.xlsx
+2026-07-10 23:46:40,539 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-10 23:46:40,539 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-10 23:46:40,539 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-10 23:46:40,817 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.24 ثانية
+2026-07-10 23:46:40,879 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (54023 صف)
+2026-07-10 23:46:41,071 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_m3_neglect.xlsx
+2026-07-10 23:46:54,446 [INFO] ExcelWriterXL — ✅ الإهمال sheets written
+2026-07-10 23:46:54,447 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 3 — الإهمال)
+2026-07-10 23:46:54,448 [INFO] ExcelWriterXL — ✅ Summary sheet written (5 KPIs)
+2026-07-10 23:47:07,835 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_m3_neglect.xlsx
+2026-07-10 23:47:07,839 [WARNING] Module1_Errors — لم يتم العثور على أعمدة المطابقة — سيتم تجاهل القاعدة 4.
+2026-07-10 23:47:07,926 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_m1_errors.xlsx
+2026-07-10 23:47:17,243 [INFO] ExcelWriterXL — ✅ اخطاء النظام sheet written (54023 rows)
+2026-07-10 23:47:17,244 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 1 — أخطاء النظام)
+2026-07-10 23:47:17,245 [INFO] ExcelWriterXL — ✅ Summary sheet written (8 KPIs)
+2026-07-10 23:47:26,292 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_m1_errors.xlsx
+2026-07-10 23:47:26,367 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_m2_contact.xlsx
+2026-07-10 23:47:34,914 [INFO] ExcelWriterXL — ✅ التوصل sheet written
+2026-07-10 23:47:34,915 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 2 — التوصل وعدم التوصل)
+2026-07-10 23:47:34,915 [INFO] ExcelWriterXL — ✅ Summary sheet written (5 KPIs)
+2026-07-10 23:47:44,032 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_m2_contact.xlsx
+2026-07-10 23:47:46,554 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_m7_targets.xlsx
+2026-07-10 23:47:56,685 [INFO] ExcelWriterXL — ✅ العملاء المستهدفة sheet written
+2026-07-10 23:47:56,686 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 7 — العملاء المستهدفة)
+2026-07-10 23:47:56,686 [INFO] ExcelWriterXL — ✅ Summary sheet written (4 KPIs)
+2026-07-10 23:48:06,698 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_m7_targets.xlsx
+2026-07-11 00:16:11,079 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-11 00:16:11,079 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-11 00:16:11,079 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-11 00:16:11,393 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (54023 صف) في 1.29 ثانية
+2026-07-11 00:16:11,450 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (54023 صف)
+2026-07-11 00:16:11,645 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_m3_neglect.xlsx
+2026-07-11 00:16:24,937 [INFO] ExcelWriterXL — ✅ الإهمال sheets written
+2026-07-11 00:16:24,938 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 3 — الإهمال)
+2026-07-11 00:16:24,938 [INFO] ExcelWriterXL — ✅ Summary sheet written (5 KPIs)
+2026-07-11 00:16:38,368 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_m3_neglect.xlsx
+2026-07-11 00:16:38,376 [WARNING] Module1_Errors — لم يتم العثور على أعمدة المطابقة — سيتم تجاهل القاعدة 4.
+2026-07-11 00:16:38,454 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_m1_errors.xlsx
+2026-07-11 00:16:47,581 [INFO] ExcelWriterXL — ✅ اخطاء النظام sheet written (54023 rows)
+2026-07-11 00:16:47,582 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 1 — أخطاء النظام)
+2026-07-11 00:16:47,583 [INFO] ExcelWriterXL — ✅ Summary sheet written (8 KPIs)
+2026-07-11 00:16:56,480 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_m1_errors.xlsx
+2026-07-11 00:16:56,552 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_m2_contact.xlsx
+2026-07-11 00:17:05,018 [INFO] ExcelWriterXL — ✅ التوصل sheet written
+2026-07-11 00:17:05,019 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 2 — التوصل وعدم التوصل)
+2026-07-11 00:17:05,020 [INFO] ExcelWriterXL — ✅ Summary sheet written (5 KPIs)
+2026-07-11 00:17:14,062 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_m2_contact.xlsx
+2026-07-11 00:17:14,072 [INFO] Module7_Targets — ▶ بدء تحديد العملاء المستهدفة (Polars)
+2026-07-11 00:17:18,711 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_m7_targets.xlsx
+2026-07-11 00:17:28,649 [INFO] ExcelWriterXL — ✅ العملاء المستهدفة sheet written
+2026-07-11 00:17:28,650 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 7 — العملاء المستهدفة)
+2026-07-11 00:17:28,651 [INFO] ExcelWriterXL — ✅ Summary sheet written (4 KPIs)
+2026-07-11 00:17:38,149 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_m7_targets.xlsx
+2026-07-11 00:24:23,269 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-11 00:24:23,269 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-11 00:24:23,269 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-11 00:24:23,714 [INFO] STC_OPS — 🎯 تم تصفية المحفظة لتشمل فقط مشرفي العمليات الأربعة (لمياء، تركي، محمد، منيرة) - المتبقي: 32886 صف
+2026-07-11 00:24:23,715 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (32886 صف) في 2.24 ثانية
+2026-07-11 00:24:23,837 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (32886 صف)
+2026-07-11 00:24:23,850 [INFO] Module3_Neglect — 🚫 تم استبعاد حالات (عدم توصل - مسجون - اعتراض - متوفي) - المتبقي: 31078 صف
+2026-07-11 00:24:24,063 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_m3_neglect.xlsx
+2026-07-11 00:24:39,428 [INFO] ExcelWriterXL — ✅ الإهمال sheets written
+2026-07-11 00:24:39,429 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 3 — الإهمال)
+2026-07-11 00:24:39,430 [INFO] ExcelWriterXL — ✅ Summary sheet written (5 KPIs)
+2026-07-11 00:24:54,586 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_m3_neglect.xlsx
+2026-07-11 00:24:54,596 [WARNING] Module1_Errors — لم يتم العثور على أعمدة المطابقة — سيتم تجاهل القاعدة 4.
+2026-07-11 00:24:54,678 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_m1_errors.xlsx
+2026-07-11 00:25:03,475 [INFO] ExcelWriterXL — ✅ اخطاء النظام sheet written (32886 rows)
+2026-07-11 00:25:03,477 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 1 — أخطاء النظام)
+2026-07-11 00:25:03,478 [INFO] ExcelWriterXL — ✅ Summary sheet written (8 KPIs)
+2026-07-11 00:25:12,491 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_m1_errors.xlsx
+2026-07-11 00:25:12,573 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_m2_contact.xlsx
+2026-07-11 00:25:20,922 [INFO] ExcelWriterXL — ✅ التوصل sheet written
+2026-07-11 00:25:20,924 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 2 — التوصل وعدم التوصل)
+2026-07-11 00:25:20,925 [INFO] ExcelWriterXL — ✅ Summary sheet written (5 KPIs)
+2026-07-11 00:25:29,512 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_m2_contact.xlsx
+2026-07-11 00:25:29,514 [INFO] Module7_Targets — ▶ بدء تحديد العملاء المستهدفة (Polars)
+2026-07-11 00:25:34,272 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_m7_targets.xlsx
+2026-07-11 00:25:42,930 [INFO] ExcelWriterXL — ✅ العملاء المستهدفة sheet written
+2026-07-11 00:25:42,931 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 7 — العملاء المستهدفة)
+2026-07-11 00:25:42,932 [INFO] ExcelWriterXL — ✅ Summary sheet written (4 KPIs)
+2026-07-11 00:25:52,089 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_m7_targets.xlsx
+2026-07-11 00:26:55,820 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-11 00:26:55,821 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-11 00:26:55,821 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-11 00:26:56,307 [INFO] STC_OPS — 🎯 تم تصفية المحفظة لتشمل فقط مشرفي العمليات الأربعة (لمياء، تركي، محمد، منيرة) - المتبقي: 32886 صف
+2026-07-11 00:26:56,308 [INFO] STC_OPS — ✅ تم تحميل الملف بنجاح: المحفظه الموزعه.xlsx (32886 صف) في 2.13 ثانية
+2026-07-11 00:26:56,402 [INFO] Module3_Neglect — ▶ بدء تحليل الإهمال (Polars) (32886 صف)
+2026-07-11 00:26:56,412 [INFO] Module3_Neglect — 🚫 تم استبعاد حالات (عدم توصل - مسجون - اعتراض - متوفي - خروج نهائي - تسوية) - المتبقي: 30920 صف
+2026-07-11 00:26:56,628 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_m3_neglect.xlsx
+2026-07-11 00:27:11,401 [INFO] ExcelWriterXL — ✅ الإهمال sheets written
+2026-07-11 00:27:11,402 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 3 — الإهمال)
+2026-07-11 00:27:11,403 [INFO] ExcelWriterXL — ✅ Summary sheet written (5 KPIs)
+2026-07-11 00:27:26,350 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_m3_neglect.xlsx
+2026-07-11 00:27:26,357 [WARNING] Module1_Errors — لم يتم العثور على أعمدة المطابقة — سيتم تجاهل القاعدة 4.
+2026-07-11 00:27:26,442 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_m1_errors.xlsx
+2026-07-11 00:27:34,925 [INFO] ExcelWriterXL — ✅ اخطاء النظام sheet written (32886 rows)
+2026-07-11 00:27:34,927 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 1 — أخطاء النظام)
+2026-07-11 00:27:34,928 [INFO] ExcelWriterXL — ✅ Summary sheet written (8 KPIs)
+2026-07-11 00:27:43,581 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_m1_errors.xlsx
+2026-07-11 00:27:43,661 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_m2_contact.xlsx
+2026-07-11 00:27:52,357 [INFO] ExcelWriterXL — ✅ التوصل sheet written
+2026-07-11 00:27:52,358 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 2 — التوصل وعدم التوصل)
+2026-07-11 00:27:52,359 [INFO] ExcelWriterXL — ✅ Summary sheet written (5 KPIs)
+2026-07-11 00:28:01,264 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_m2_contact.xlsx
+2026-07-11 00:28:01,265 [INFO] Module7_Targets — ▶ بدء تحديد العملاء المستهدفة (Polars)
+2026-07-11 00:28:06,039 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_m7_targets.xlsx
+2026-07-11 00:28:14,409 [INFO] ExcelWriterXL — ✅ العملاء المستهدفة sheet written
+2026-07-11 00:28:14,410 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 7 — العملاء المستهدفة)
+2026-07-11 00:28:14,412 [INFO] ExcelWriterXL — ✅ Summary sheet written (4 KPIs)
+2026-07-11 00:28:23,523 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_m7_targets.xlsx
+2026-07-11 12:11:44,122 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 40, falling back to string
+2026-07-11 12:11:44,125 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 41, falling back to string
+2026-07-11 12:11:44,125 [WARNING] fastexcel.types.dtype — Could not determine dtype for column 42, falling back to string
+2026-07-11 12:11:44,442 [INFO] Module6B_Rotation — ▶ بدء السحب والتدوير — المحصل: أحمد محمد — المشرف: منيرة علي
+2026-07-11 12:11:44,444 [INFO] Module6B_Rotation —   📋 عدد سجلات المحصل المسحوب: 600
+2026-07-11 12:11:44,464 [INFO] Module6B_Rotation —   👥 المحصلون المتاحون (14): ['ابسا عبدالرحمن', 'احمد الحبشي', 'انور محمد', 'ايمن صلاح', 'خليل حسن', 'شيماء احمد', 'عبدالرحمن ثابت', 'عزالدين احمد', 'فاطمة سعد', 'محمد اسماعيل', 'مصعب عبدالله', 'نعمان عبدالقادر', 'هشام احمد', 'هشام محمد']
+2026-07-11 12:11:44,489 [INFO] Module6B_Rotation —   ✅ اكتملت عملية السحب والتدوير: 522 عميل → 14 محصل
+2026-07-11 12:11:44,489 [INFO] ExcelWriterXL — 🗂  تهيئة ملف الإخراج (xlsxwriter): c:\Users\dell\Downloads\فايلات مهاره\test_rotation_output.xlsx
+2026-07-11 12:11:44,491 [INFO] ExcelWriterXL — ✅ Dashboard sheet written (task 6 — السحب والتدوير)
+2026-07-11 12:11:44,589 [INFO] ExcelWriterXL — ✅ Rotation sheets written
+2026-07-11 12:11:44,784 [INFO] ExcelWriterXL — 💾 Workbook saved → c:\Users\dell\Downloads\فايلات مهاره\test_rotation_output.xlsx
