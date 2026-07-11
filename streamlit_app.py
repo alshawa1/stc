@@ -4,17 +4,14 @@ import tempfile
 from datetime import datetime
 import polars as pl
 import streamlit as st
-
 # ─── إعداد مسار المشروع ───
 THIS_DIR = os.path.dirname(os.path.abspath(__file__))
 STC_DIR = os.path.join(THIS_DIR, "STC_System")
 if STC_DIR not in sys.path:
     sys.path.insert(0, STC_DIR)
-
 from core.data_loader import load_files
 from core.utils import MAIN_PORTFOLIO, PROMISE_PAY, MAHARAH_PAY, COMPANY_PAY
 from export.excel_writer_xl import ExcelReportWriter
-
 # ─── إعدادات الصفحة والتصميم ───
 st.set_page_config(
     page_title="مهارة سيستم - لوحة العمليات الذكية",
@@ -22,7 +19,6 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded"
 )
-
 # تخصيص المظهر بالكامل ودعم اللغة العربية والاتجاه من اليمين لليسار (RTL)
 st.markdown("""
     <style>
@@ -79,7 +75,6 @@ st.markdown("""
     }
     </style>
 """, unsafe_allow_html=True)
-
 # ─── تعريف البرامج والموديولات ───
 MODULES = {
     "rotation": {
@@ -124,13 +119,34 @@ MODULES = {
         ]
     }
 }
-
+def read_excel_calamine(file_path: str) -> pl.DataFrame:
+    from python_calamine import CalamineWorkbook
+    wb = CalamineWorkbook.from_path(file_path)
+    sheet = wb.get_sheet_by_name(wb.sheet_names[0])
+    data = sheet.to_python()
+    if not data:
+        return pl.DataFrame()
+    headers = []
+    seen = {}
+    for i, h in enumerate(data[0]):
+        h_str = str(h).strip() if h is not None else f"Column_{i}"
+        if not h_str:
+            h_str = f"Column_{i}"
+        if h_str in seen:
+            seen[h_str] += 1
+            h_str = f"{h_str}_{seen[h_str]}"
+        else:
+            seen[h_str] = 0
+        headers.append(h_str)
+    
+    records = data[1:]
+    return pl.DataFrame(records, schema=headers, orient="row")
 # ─── الدوال المساعدة لتجهيز بيانات التدوير ───
 @st.cache_data
 def scan_portfolio_for_rotation(file_path):
     """يقرأ ملف المحفظة ويستخرج المشرفين والمحصلين لتسريع عملية الاختيار"""
     try:
-        df = pl.read_excel(file_path, engine="calamine")
+        df = read_excel_calamine(file_path)
         from modules.module6b_rotation import PortfolioRotationModule
         supervisors = PortfolioRotationModule.get_supervisors(df)
         mapping = {}
@@ -140,12 +156,10 @@ def scan_portfolio_for_rotation(file_path):
     except Exception as e:
         st.error(f"حدث خطأ أثناء فحص الملف: {e}")
         return None
-
 # ─── واجهة المستخدم ───
 # الهيدر الرئيسي
 st.markdown("<h1 style='text-align: center; color: #58a6ff;'>🏢 مهارة سيستم - لوحة العمليات الذكية</h1>", unsafe_allow_html=True)
 st.markdown("<p style='text-align: center; color: #8b949e; font-size: 16px; margin-bottom: 30px;'>محرك معالجة البيانات المتقدم لأتمتة عمليات مهارة وSTC</p>", unsafe_allow_html=True)
-
 # الشريط الجانبي
 with st.sidebar:
     st.markdown("<h3 style='color: #58a6ff; text-align: right;'>⚙️ البرامج المتاحة</h3>", unsafe_allow_html=True)
@@ -158,16 +172,13 @@ with st.sidebar:
     
     st.markdown("---")
     st.markdown("<div style='text-align: right; font-size: 12px; color: #8b949e;'>مهارة سيستم &copy; 2026<br>جميع الحقوق محفوظة</div>", unsafe_allow_html=True)
-
 # معلومات البرنامج المختار
 module_info = MODULES[selected_key]
 st.markdown(f"### {module_info['name']}")
 st.info(module_info["desc"])
-
 # قسم رفع الملفات
 st.markdown("#### 📂 رفع الملفات المطلوبة")
 uploaded_files = {}
-
 cols_upload = st.columns(len(module_info["files"]))
 for i, fspec in enumerate(module_info["files"]):
     with cols_upload[i]:
@@ -176,7 +187,6 @@ for i, fspec in enumerate(module_info["files"]):
             type=["xlsx", "xls"],
             key=f"{selected_key}_{fspec['key']}"
         )
-
 # معطيات خاصة ببرنامج السحب والتدوير
 rotation_params = {}
 if selected_key == "rotation" and uploaded_files.get("portfolio"):
@@ -225,19 +235,15 @@ if selected_key == "rotation" and uploaded_files.get("portfolio"):
             os.unlink(tmp_scan_path)
         except:
             pass
-
 # زر التشغيل
 st.markdown("---")
 ready_to_run = True
-
 # التحقق من الملفات المطلوبة
 for fspec in module_info["files"]:
     if fspec["required"] and not uploaded_files.get(fspec["key"]):
         ready_to_run = False
-
 if selected_key == "rotation" and not rotation_params:
     ready_to_run = False
-
 if st.button("🚀 تشغيل التحليل والمعالجة", disabled=not ready_to_run, use_container_width=True):
     temp_files = []
     path_map = {}
